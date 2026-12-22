@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Navigate</title>
+    <link rel="stylesheet" href="room.css">
+</head>
+<body>
+
+    <!-- Main Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Welcome to Room Navigate</h1>
+            <p>Your perfect space awaits</p>
+            <a href="#book-room" class="btn">Book a Room</a>
+        </div>
+    </header>
+
+    <!-- Living Room Section -->
+    <section id="living-room" class="room">
+        <div class="container">
+            <h2>Living Room</h2>
+            <p>Relax in a cozy and modern space with perfect lighting and comfy furniture.</p>
+            <a href="#book-room" class="btn">Book Living Room</a>
+        </div>
+    </section>
+
+    <!-- Bedroom Section -->
+    <section id="bedroom" class="room">
+        <div class="container">
+            <h2>Bedroom</h2>
+            <p>Enjoy a peaceful night's sleep in your stylish and serene bedroom.</p>
+            <a href="#book-room" class="btn">Book Bedroom</a>
+        </div>
+    </section>
+
+    <!-- Kitchen Section -->
+    <section id="kitchen" class="room">
+        <div class="container">
+            <h2>Kitchen</h2>
+            <p>Cook your favorite meals in a fully-equipped kitchen with modern appliances.</p>
+            <a href="#book-room" class="btn">Book Kitchen</a>
+        </div>
+    </section>
+
+    <!-- Bathroom Section -->
+    <section id="bathroom" class="room">
+        <div class="container">
+            <h2>Bathroom</h2>
+            <p>Relax and unwind in a spacious, clean bathroom with luxurious finishes.</p>
+            <a href="#book-room" class="btn">Book Bathroom</a>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="book-room" class="room">
+        <div class="container">
+            <h2>Book a Room</h2>
+            <form action="#" method="post">
+                <label for="room-type">Select Room Type:</label>
+                <select id="room-type" name="room-type">
+                    <option value="living-room">Living Room</option>
+                    <option value="bedroom">Bedroom</option>
+                    <option value="kitchen">Kitchen</option>
+                    <option value="bathroom">Bathroom</option>
+                </select>
+
+                <label for="date">Select Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Select Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <button type="submit" class="btn">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Room Navigate. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
